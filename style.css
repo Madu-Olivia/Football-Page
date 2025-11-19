@@ -1,0 +1,643 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #292828;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    background-color: black;
+    align-items: center;
+    padding:    1rem;
+   border-bottom: 4px solid #ff6347;
+   gap: 3rem;
+   
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    
+
+}
+
+li {
+    cursor: pointer;}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.navbar a:hover {
+    color: #ff6347;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;        /* matches navbar */
+    border: 2px solid #ff6347;     /* tomato border */
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;          /* for <a> links */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+    background-color: #ff6347;      /* tomato fill on hover */
+    color: white;
+    border-color: #ff6347;
+}
+
+
+
+.content1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 30px;
+
+}
+
+.firstp1{
+    margin-top: 20px;
+    padding: 19px;
+}
+
+.firstp1 img {
+    width: 650px;
+    height: auto;
+    margin-left: 100px;
+    
+}
+
+
+.text1 {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 40rem;
+    background-color: #333333;
+    font-size: 0.9rem;
+    width: 650px;
+   margin-left: 100px;
+   
+}
+
+.para1 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-top: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+ /* button */
+
+.text1 summary {
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-style: italic;
+}
+
+.text1 summary::-webkit-details-marker {
+    display: none;
+}
+
+/* side-article */
+
+.side-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* first aside */
+.text2 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    
+}
+.textp2 img {
+    width: 300px;
+    height: 132px;
+}
+.textp2 {
+    margin-top: 40px;
+}
+
+.text2 {
+    padding: 10px;
+    font-size: 1rem;
+    text-align: center;
+    width: 300px;
+}
+.text2 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text2 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text2 p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* second  */
+
+.textp3 p {
+    margin-top: 35px;
+    
+}
+.textp3 img {
+    width: 300px;
+    height: 132px;
+    margin-top: 10px;
+}
+
+/* second aside  */
+
+.second-aside {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.text3 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    width: 300px;
+    margin-left: 120px;
+    padding: 15px;
+}
+
+
+
+.textp4 img {
+    width: 300px;
+    height: auto;
+    margin-left: 120px;
+    margin-top: 10px;
+}
+
+
+.text3 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text3 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text3 p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* fifth aside  */
+
+.textp5 img {
+    width: 300px;
+    height: auto;
+    margin-left: 45px;
+    margin-top: 10px;
+}   
+
+.text4 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    width: 300px;
+    margin-left: 45px;
+    padding: 15px;
+}
+
+.text4 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text4 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text4 p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+/* sixth aside */
+
+/* .third-aside {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; */
+
+
+.textp6 img {
+    width: 300px;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 119px;
+}
+
+.text5 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    width: 300px;
+    margin-left: 119px;
+    padding: 15px;
+    
+}
+
+.text5 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text5 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text5 p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    
+}
+
+
+.textp7 img {
+    width: 300px;
+    height: auto;
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+.text6 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    width: 300px;
+    margin-left: 45px;
+    padding: 23px;
+    
+}
+
+.text6 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text6 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text6 p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    
+}
+
+
+
+.header {
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 10px;
+    font-family:  Verdana,'Segoe UI', Tahoma, Geneva, sans-serif;
+    position: sticky;
+    top: 0;
+    background: #333333;
+    padding: 10px 0;
+}
+
+.textp8 {
+    margin-top: 20px;
+    background-color: #333333;
+    color: white;
+    padding: 0 15px 15px 15px;
+    font-size: 1.2rem;
+    line-height: 1rem;
+    width: 300px;
+    margin-left: 119px;
+    height: 400px;
+    font-weight: bold;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    
+}
+.textp8 ::-webkit-scrollbar {
+    display: none;
+}
+
+.h5 {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+hr {
+    margin: 20px;
+    border: 1px solid #292828;
+}
+
+
+.textp9 img {
+    width: 300px;
+    height: auto;
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+.text7 {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    width: 300px;
+    margin-left: 45px;
+    padding: 23px;
+    
+}
+
+.text7 summary {
+    font-size: 0.9rem;
+    font-weight: small;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text7 summary::-webkit-details-marker {
+    display: none;
+}
+
+.text7 p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    
+}
+
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+/* media query */
+@media (max-width: 992px) {
+
+    .content1 {
+        grid-template-columns: 1fr;   /* Stack main content + side articles */
+        text-align: center;
+    }
+
+    /* Main image */
+    .firstp1 img {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .text1 {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    /* Aside containers centered */
+    .side-articles,
+    .second-aside,
+    .third-aside {
+        align-items: center;
+    }
+
+    /* Any aside block */
+    .text2, .text3, .text4, .text5, .text6, .text7,
+    .textp2 img, .textp3 img, .textp4 img, 
+    .textp5 img, .textp6 img, .textp7 img, .textp9 img {
+        margin-left: 0 !important;
+    }
+}
+
+
+/* ============================================
+   PHONES – max-width: 768px
+   ============================================ */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* Main image */
+    .firstp1 img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Main text */
+    .text1 {
+        width: 100%;
+        padding: 15px;
+        font-size: 0.85rem;
+    }
+
+    /* Asides centered */
+    .side-articles,
+    .second-aside,
+    .third-aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* All aside boxes */
+    .text2, .text3, .text4, .text5, .text6, .text7 {
+        width: 90%;
+        max-width: 320px;
+        margin: 10px auto;
+    }
+
+    /* Aside images – prevent stretching */
+    .textp2 img, .textp3 img, .textp4 img,
+    .textp5 img, .textp6 img, .textp7 img, .textp9 img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* Sidebar scroller */
+    .textp8 {
+        width: 90%;
+        margin: 10px auto;
+        height: auto;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .textp8 {
+        width: 90%;
+        max-width: 300px;
+        margin: 10px auto;
+        height: 450px;       /* smaller height for small screens */
+        overflow-y: auto;    /* enable vertical scroll */
+        scrollbar-width: thin; /* optional for thin scrollbar */
+    }
+
+    /* Hide scrollbar if you want */
+    .textp8::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+
+/* ============================================
+   VERY SMALL PHONES – max-width: 480px
+   ============================================ */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .firstp1 img {
+        max-width: 280px;
+    }
+
+    .text1 {
+        font-size: 0.8rem;
+    }
+
+    .text2, .text3, .text4, .text5, .text6, .text7 {
+        width: 95%;
+        max-width: 300px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+
+    /* Main content stacks in 1 column */
+    .content1 {
+        grid-template-columns: 1fr; 
+        padding: 20px;
+    }
+
+    /* Main image resizes and centers */
+    .firstp1 img {
+        width: 80%;
+        max-width: 500px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* Main text box */
+    .text1 {
+        width: 80%;
+        max-width: 500px;
+        margin: 10px auto;
+        font-size: 0.9rem;
+    }
+
+    /* Center side articles */
+    .side-articles,
+    .second-aside,
+    .third-aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Aside boxes & images resize together */
+    .text2, .text3, .text4, .text5, .text6, .text7 {
+        width: 90%;
+        max-width: 300px;
+        margin: 15px auto;
+        font-size: 0.95rem;
+    }
+
+    .textp2 img, .textp3 img, .textp4 img,
+    .textp5 img, .textp6 img, .textp7 img, .textp9 img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* Sidebar scroll box */
+    .textp8 {
+        width: 90%;
+        max-width: 300px;
+        margin: 10px auto;
+    }
+}
